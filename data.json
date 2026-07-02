@@ -1,0 +1,34 @@
+{
+  "articles": [
+    { "slug": "ai-assistants-for-south-african-service-businesses-answer-cu", "title": "AI Assistants for South African Service Businesses: Answer Customers 24/7", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["ai assistant", "customer service automation", "small business south africa"] },
+    { "slug": "client-portals-how-sa-professionals-win-repeat-business", "title": "Client Portals: How SA Professionals Win Repeat Business", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["client portal", "repeat business", "professional services"] },
+    { "slug": "graphic-design-for-small-businesses-flyers-ads-and-social-po", "title": "Graphic Design for Small Businesses: Flyers, Ads and Social Posts That Sell", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["graphic design", "flyers", "social media marketing"] },
+    { "slug": "how-a-booking-system-gets-your-salon-more-clients-in-south-a", "title": "How a Booking System Gets Your Salon More Clients in South Africa", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["booking system", "salon software", "online appointments"] },
+    { "slug": "how-much-does-a-logo-cost-in-south-africa-2026-price-guide", "title": "How Much Does a Logo Cost in South Africa? (2026 Price Guide)", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["logo cost", "logo design price", "branding south africa"] },
+    { "slug": "how-much-does-a-website-cost-in-south-africa-in-2026", "title": "How Much Does a Website Cost in South Africa in 2026?", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["website cost", "web design price", "website south africa"] },
+    { "slug": "online-ordering-systems-for-restaurants-and-takeaways-in-sou", "title": "Online Ordering Systems for Restaurants and Takeaways in South Africa", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["online ordering", "restaurant website", "takeaway system"] },
+    { "slug": "pc-and-laptop-repairs-what-to-check-before-you-pay-for-a-fix", "title": "PC and Laptop Repairs: What to Check Before You Pay for a Fix", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["laptop repair", "pc repair", "computer fix south africa"] },
+    { "slug": "school-website-design-in-2026-best-practices-examples", "title": "School Website Design in 2026: Best Practices & Examples", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["school website design", "education website", "best practices"] },
+    { "slug": "school-website-design-in-south-africa-a-complete-guide-for-p", "title": "School Website Design in South Africa: A Complete Guide for Principals", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["school website", "principals guide", "education south africa"] },
+    { "slug": "tutoring-centre-websites-how-to-get-more-student-sign-ups-on", "title": "Tutoring Centre Websites: How to Get More Student Sign-Ups Online", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["tutoring website", "student sign-ups", "education marketing"] },
+    { "slug": "website-vs-facebook-page-why-your-south-african-business-nee", "title": "Website vs Facebook Page: Why Your South African Business Needs Both", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["website vs facebook", "online presence", "small business marketing"] },
+    { "slug": "why-every-private-clinic-in-south-africa-needs-a-patient-por", "title": "Why Every Private Clinic in South Africa Needs a Patient Portal", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["patient portal", "private clinic", "healthcare software"] }
+  ],
+  "keywords": [
+    { "term": "website cost south africa", "avgRank": 6 },
+    { "term": "logo design price south africa", "avgRank": 9 },
+    { "term": "school website design", "avgRank": 4 },
+    { "term": "salon booking system", "avgRank": 8 },
+    { "term": "client portal software", "avgRank": 12 },
+    { "term": "ai assistant small business", "avgRank": 14 },
+    { "term": "online ordering restaurant", "avgRank": 7 },
+    { "term": "laptop repair near me", "avgRank": 11 },
+    { "term": "patient portal clinic", "avgRank": 10 },
+    { "term": "tutoring centre website", "avgRank": 5 },
+    { "term": "graphic design small business", "avgRank": 13 },
+    { "term": "website vs facebook page", "avgRank": 3 },
+    { "term": "web design durban", "avgRank": 15 },
+    { "term": "affordable website south africa", "avgRank": 9 }
+  ],
+  "crawler": { "totalPages": 47, "lastCrawl": "2026-07-02T08:00:00Z", "status": "idle" }
+}
