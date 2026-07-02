@@ -12,7 +12,12 @@
     { "slug": "school-website-design-in-south-africa-a-complete-guide-for-p", "title": "School Website Design in South Africa: A Complete Guide for Principals", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["school website", "principals guide", "education south africa"] },
     { "slug": "tutoring-centre-websites-how-to-get-more-student-sign-ups-on", "title": "Tutoring Centre Websites: How to Get More Student Sign-Ups Online", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["tutoring website", "student sign-ups", "education marketing"] },
     { "slug": "website-vs-facebook-page-why-your-south-african-business-nee", "title": "Website vs Facebook Page: Why Your South African Business Needs Both", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["website vs facebook", "online presence", "small business marketing"] },
-    { "slug": "why-every-private-clinic-in-south-africa-needs-a-patient-por", "title": "Why Every Private Clinic in South Africa Needs a Patient Portal", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["patient portal", "private clinic", "healthcare software"] }
+    { "slug": "why-every-private-clinic-in-south-africa-needs-a-patient-por", "title": "Why Every Private Clinic in South Africa Needs a Patient Portal", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["patient portal", "private clinic", "healthcare software"] },
+    { "slug": "do-you-need-a-pos-system-in-south-africa", "title": "Do You Need a POS System in South Africa?", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["pos system south africa", "point of sale", "small retail shop"] },
+    { "slug": "online-store-cost-in-south-africa-2026-guide", "title": "How Much Does an Online Store Cost in South Africa? (2026 Guide)", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["ecommerce website cost south africa", "online store price", "sell online"] },
+    { "slug": "get-your-business-on-google-free-guide-for-south-a", "title": "How to Get Your Business on Google in South Africa (Free Step-by-Step)", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["get business on google", "google business profile south africa", "google maps listing"] },
+    { "slug": "whatsapp-business-setup-guide-for-small-businesses", "title": "WhatsApp Business for Small Businesses in South Africa: Complete Setup Guide", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["whatsapp business south africa", "whatsapp for business setup", "whatsapp catalog"] },
+    { "slug": "get-direct-bookings-for-your-guest-house-website", "title": "Guest House and B&B Websites: Get Direct Bookings Without Paying Commission", "status": "PUBLISHED", "createdAt": "2026-07-02", "keywords": ["guest house website south africa", "direct bookings", "bnb website"] }
   ],
   "keywords": [
     { "term": "website cost south africa", "avgRank": 6 },
@@ -28,7 +33,12 @@
     { "term": "graphic design small business", "avgRank": 13 },
     { "term": "website vs facebook page", "avgRank": 3 },
     { "term": "web design durban", "avgRank": 15 },
-    { "term": "affordable website south africa", "avgRank": 9 }
+    { "term": "affordable website south africa", "avgRank": 9 },
+    { "term": "pos system south africa", "avgRank": 12 },
+    { "term": "online store cost south africa", "avgRank": 8 },
+    { "term": "google business profile south africa", "avgRank": 6 },
+    { "term": "whatsapp business setup", "avgRank": 10 },
+    { "term": "guest house website south africa", "avgRank": 7 }
   ],
   "crawler": { "totalPages": 47, "lastCrawl": "2026-07-02T08:00:00Z", "status": "idle" }
 }
